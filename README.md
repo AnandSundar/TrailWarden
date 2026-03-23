@@ -23,6 +23,11 @@
 
 ---
 
+
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/12485a4d-53f7-4dd6-9cba-c751c73f3e62" />
+
+
+
 ## 🔍 The Problem
 
 Imagine a security camera system that records everything — except when you need the footage, you discover it was never turned on. That's what happens when AWS CloudTrail is misconfigured.
@@ -273,6 +278,13 @@ flowchart TD
 legacy-migration-trail,arn:aws:cloudtrail:us-west-2:123456789012:trail/legacy-migration-trail,us-west-2,MEDIUM,Multi-Region Coverage,FAIL,HIGH,SOC2_CC7.2|NIST_AU-2,IsMultiRegionTrail: False, IncludeGlobalServiceEvents: False,aws cloudtrail update-trail --name legacy-migration-trail --is-multi-region-trail --include-global-service-events
 ```
 
+<img width="1007" height="708" alt="image" src="https://github.com/user-attachments/assets/70ca8c32-da54-443c-a17c-66a2c40bb565" />
+
+
+
+<img width="1093" height="715" alt="image" src="https://github.com/user-attachments/assets/2f1afd82-69f0-4384-aaa6-bbea44e43b0f" />
+
+
 ---
 
 ## 🚀 Installation & Quick Start
@@ -465,8 +477,8 @@ That's the work I want to do. I'm looking for a team that treats compliance as a
 
 ## 🤝 Connect
 
-- **GitHub**: [github.com/webber](https://github.com/webber)
-- **LinkedIn**: [linkedin.com/in/webber](https://linkedin.com/in/webber)
+- **GitHub**: [github.com/webber](https://github.com/anandsundar)
+- **LinkedIn**: [linkedin.com/in/webber](https://linkedin.com/in/anandsundar96)
 
 ---
 
